@@ -44,6 +44,11 @@ class Accdb {
 # Config
 
 Configration.Builderを使う。
+NuGetでMicrosoft.Extensions.Configurationをインストールします。
+Microsoft.Extensions.Configuration.FileExtensions
+Microsoft.Extensions.Configuration.Json
+Microsoft.Extensions.Configuration.EnvironmentVariables
+Microsoft.Extensions.Configuration.UserSecrets
 
 https://mseeeen.msen.jp/load-settings-to-own-class-from-configuration-in-dotnet-core/
 
