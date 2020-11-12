@@ -70,3 +70,11 @@ uris = config
     .ToList();
 ```
 
+# ファイルかフォルダ（ディレクトリ）かを確認する方法
+
+```cs
+var isDirectory = File.GetAttributes(path).HasFlag(FileAttributes.Directory);
+```
+
+
+
