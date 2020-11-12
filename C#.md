@@ -129,5 +129,59 @@ class DirectoryCopyExample
     }
 }
 ```
+## いい感じにコピーしてくれる
 
+```cs
+class ObjectCopier {
+    DirectoryInfo dstDir;
+
+    public ObjectCopier(DirectoryInfo dstDir) {
+        this.dstDir = dstDir;
+    }
+
+    /// <summary>
+    /// いい感じにコピーしてくれる
+    /// </summary>
+    /// <param name="path">ディレクトリ or ファイル</param>
+    public void ObjectCopy(string path) {
+        var isDirectory = File.GetAttributes(path).HasFlag(FileAttributes.Directory);
+
+        if (isDirectory) {
+            RecursiveDirCopy(path, this.dstDir.FullName);
+        } else {
+            FileCopy(new FileInfo(path), this.dstDir.FullName);
+        }
+    }
+
+    /// <see>https://docs.microsoft.com/ja-jp/dotnet/standard/io/how-to-copy-directories </see>
+    void RecursiveDirCopy(string sourceDirPath, string destDirPath) {
+        // Get the subdirectories for the specified directory.
+        DirectoryInfo currentDi = new DirectoryInfo(sourceDirPath);
+
+        if (!currentDi.Exists) {
+            throw new DirectoryNotFoundException(
+                $"Source directory does not exist or could not be found: {sourceDirPath}");
+        }
+
+        // If the destination directory doesn't exist, create it.       
+        Directory.CreateDirectory(destDirPath);
+
+        // Get the files in the directory and copy them to the new location.
+        foreach (FileInfo file in currentDi.GetFiles()) {
+            FileCopy(file, destDirPath);
+        }
+
+        // If copying subdirectories, copy them and their contents to new location.            
+        foreach (DirectoryInfo subdir in currentDi.GetDirectories()) {
+            var dstSubDir = Path.Combine(destDirPath, subdir.Name);
+            RecursiveDirCopy(subdir.FullName, dstSubDir);
+        }
+    }
+
+    private static void FileCopy(FileInfo file, string destDirName) {
+        var tempPath = Path.Combine(destDirName, file.Name);
+        file.CopyTo(tempPath, false);
+    }
+}
+```
 
