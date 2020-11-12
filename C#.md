@@ -40,3 +40,23 @@ class Accdb {
     }
 }
 ```
+
+# Config
+
+Configration.Builderを使う。
+
+https://mseeeen.msen.jp/load-settings-to-own-class-from-configuration-in-dotnet-core/
+
+```cs
+builder.AddJsonFile(@"Resource/settings.json");
+
+var config = builder.Build();
+
+uris = config
+    .GetSection("webHookUrls")
+    .GetChildren()
+    .AsEnumerable()
+    .Select(kv => new Uri(kv.Value))
+    .ToList();
+```
+
