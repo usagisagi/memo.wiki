@@ -3,7 +3,6 @@
 ```csharp
 class Accdb {
     private readonly string accdbPath;
-    private readonly string databasePath;
 
 #if DEBUG
     private readonly string PROVIDER = @"Microsoft.Jet.OLEDB.4.0";
