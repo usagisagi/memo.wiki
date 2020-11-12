@@ -51,6 +51,7 @@ NuGetでMicrosoft.Extensions.Configurationをインストールします。
 - Microsoft.Extensions.Configuration.Json
 - Microsoft.Extensions.Configuration.EnvironmentVariables
 - Microsoft.Extensions.Configuration.UserSecrets
+
 https://tech-blog.cloud-config.jp/2019-7-11-how-to-configuration-builder/
 
 ## Json
