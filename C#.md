@@ -4,13 +4,12 @@
 class Accdb {
     private readonly string accdbPath;
     private readonly string databasePath;
+
 #if DEBUG
     private readonly string PROVIDER = @"Microsoft.Jet.OLEDB.4.0";
 #else
     private readonly string PROVIDER = @"Microsoft.ACE.OLEDB.12.0;";
 #endif
-
-    private readonly string companyNameCol = "企業名：表示用";
 
     public Accdb(string accdbPath) {
         this.accdbPath = accdbPath;
