@@ -185,3 +185,8 @@ class ObjectCopier {
 }
 ```
 
+# 実行中パスの取得
+
+```cs
+Assembly.GetEntryAssembly().Location
+```
