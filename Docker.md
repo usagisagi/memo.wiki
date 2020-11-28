@@ -1,11 +1,7 @@
 # Dockerコンテナの作成
 
 ```sh
-docker pull ubuntu:18.04 
-docker images
-
-docker run --name ubuntu1804 -it ubuntu:18.04 /bin/bash 
-exit
+ docker run --name <image_name> --priviled --interactive --tty ubuntu bash
 ```
 
 https://www.kkaneko.jp/tools/docker/docker.html
