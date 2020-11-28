@@ -25,3 +25,4 @@ https://www.softel.co.jp/blogs/tech/archives/2659
 # ip netnsの使い方
 
 https://qiita.com/hana_shin/items/ab078b5552f5df029030
+https://www.atmarkit.co.jp/ait/articles/1709/22/news019.html
