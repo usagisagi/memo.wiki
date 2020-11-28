@@ -26,3 +26,7 @@ https://www.softel.co.jp/blogs/tech/archives/2659
 
 https://qiita.com/hana_shin/items/ab078b5552f5df029030
 https://www.atmarkit.co.jp/ait/articles/1709/22/news019.html
+
+# 仮想インタフェース一覧
+
+https://developers.redhat.com/blog/2018/10/22/introduction-to-linux-interfaces-for-virtual-networking/
