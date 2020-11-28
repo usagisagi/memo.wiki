@@ -1,0 +1,12 @@
+# Dockerコンテナの作成
+
+docker pull ubuntu:18.04 
+docker images
+
+docker run --name ubuntu1804 -it ubuntu:18.04 /bin/bash 
+exit
+
+https://www.kkaneko.jp/tools/docker/docker.html
+
+# SSHへの接続
+
