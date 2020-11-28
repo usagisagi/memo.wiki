@@ -12,3 +12,6 @@ https://www.kkaneko.jp/tools/docker/docker.html
 
 # SSHへの接続
 
+```sh
+docker exec -it network_practice /bin/bash
+```
