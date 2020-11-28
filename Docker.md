@@ -21,3 +21,7 @@ apt-get update;apt-get -y install iproute2 iputils-ping traceroute tcpdump dnsma
 # 先頭を変えたいとき
 
 https://www.softel.co.jp/blogs/tech/archives/2659
+
+# ip netnsの使い方
+
+https://qiita.com/hana_shin/items/ab078b5552f5df029030
