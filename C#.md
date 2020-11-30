@@ -193,3 +193,7 @@ Assembly.GetEntryAssembly().Location
 # CSをPSで実行
 
 https://qiita.com/Kosen-amai/items/d68b9590c9e8e8b06377
+
+# DLL -> exeにまとめる
+
+https://qiita.com/krsak/items/75a257cc0866a7e8e4aa
