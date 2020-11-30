@@ -190,3 +190,6 @@ class ObjectCopier {
 ```cs
 Assembly.GetEntryAssembly().Location
 ```
+# CSをPSで実行
+
+https://qiita.com/Kosen-amai/items/d68b9590c9e8e8b06377
