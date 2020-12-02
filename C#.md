@@ -198,6 +198,27 @@ https://qiita.com/Kosen-amai/items/d68b9590c9e8e8b06377
 
 https://qiita.com/krsak/items/75a257cc0866a7e8e4aa
 
+Nuget -> 依存関係 -> パッケージ -> ILMergeをエクスプローラーで開く
+
+
+ビルドかけたときに自動でexeとDLLをマージしてくれるようにします。
+
+Windowsアプリケーションを出力するプロジェクトのプロパティで、
+「ビルド イベント」の「ビルド後に実行するコマンドライン」に
+次の内容を追加するとビルド後にマージを行うようになります。
+（コピペですぐ使えるはず）
+
+```bat:ビルド後に実行するコマンドライン
+set fname_new=$(TargetName)_merge$(TargetExt)
+"C:¥Program Files¥Microsoft¥ILMerge¥ILMerge" /wildcards /out:%fname_new% $(TargetFileName) *.dll
+```
+
+説明不要かと思いますが、一応。（Visual C# がごにょごにょしてくれる）
+
+- $(TargetName) … アプリケーションのアセンブリ名
+- $(TargetExt) … 拡張子（.exe）
+- $(TargetFileName) … 出力される実行ファイル名
+
 # Tab補完ライブラリ
 
 https://github.com/fjunqueira/hinter
